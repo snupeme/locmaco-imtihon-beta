@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#711b35">
+  <title>Safia — Shirinlik Stylist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <main class="shell">
+    <header class="brand">
+      <div class="brand-mark">S</div>
+      <div><span>SAFIA</span><small>Shirinlik Stylist</small></div>
+    </header>
+
+    <section class="card" id="app" aria-live="polite">
+      <div id="start-screen" class="screen active">
+        <p class="eyebrow">Siz uchun yaratilgan ta’m</p>
+        <h1>Xarakteringizga mos<br><em>shirinlikni toping</em></h1>
+        <p class="lead">Kayfiyat, did va salomatlikka oid savollar orqali aynan sizga mos Safia shirinligini tanlaymiz.</p>
+        <div class="mode-grid">
+          <button class="mode" data-count="10"><b>10</b><span>Tezkor</span><small>Tez va aniq</small></button>
+          <button class="mode featured" data-count="20"><i>Eng yaxshi tanlov</i><b>20</b><span>Chuqur</span><small>Batafsil tahlil</small></button>
+          <button class="mode" data-count="30"><b>30</b><span>To‘liq</span><small>Xarakter analizi</small></button>
+        </div>
+        <p class="privacy">🔒 Javoblaringiz saqlanmaydi</p>
+      </div>
+
+      <div id="quiz-screen" class="screen">
+        <div class="quiz-top">
+          <button id="back" class="icon-btn" aria-label="Orqaga">←</button>
+          <div class="progress-wrap"><div class="progress"><span id="progress-bar"></span></div><small id="progress-text"></small></div>
+          <button id="quit" class="icon-btn" aria-label="Boshiga qaytish">×</button>
+        </div>
+        <div class="question-area">
+          <p class="eyebrow" id="category"></p>
+          <h2 id="question"></h2>
+          <div id="answers" class="answers"></div>
+        </div>
+      </div>
+
+      <div id="result-screen" class="screen">
+        <p class="eyebrow">Sizning ta’m portretingiz</p>
+        <div class="dessert-art"><span>✦</span><div id="dessert-icon">🍰</div><span>✦</span></div>
+        <p class="result-label">Sizning Safia shirinligingiz</p>
+        <h2 id="result-name"></h2>
+        <div class="match"><span>To‘plangan ball</span><b id="match-value">0 ball</b></div>
+        <div class="result-copy">
+          <article><span>🎭</span><div><b>Xarakteringiz mosligi</b><p id="personality"></p></div></article>
+          <article><span>🎨</span><div><b>Rang va estetika mosligi</b><p id="aesthetic"></p></div></article>
+          <article><span>📜</span><div><b>Shirinlik tarkibi</b><p id="composition"></p></div></article>
+          <article><span>☕</span><div><b>Mukammal juftlik</b><p id="drink"></p></div></article>
+          <article><span>🛡️</span><div><b>Allergiya check</b><p id="safety"></p></div></article>
+        </div>
+        <button id="restart" class="primary">Testni qayta boshlash</button>
+      </div>
+    </section>
+    <footer>Har bir lahza — shirin xotira</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
