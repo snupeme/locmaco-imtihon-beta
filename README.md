@@ -1,4 +1,4 @@
-# Safia Shirinlik Stylist
+# Locmaco Desert Stylist
 
 Lokal ishga tushirish:
 
